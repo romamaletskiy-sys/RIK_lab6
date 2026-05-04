@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Print Orders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <nav class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-icon">⬡</span>
+        <span class="brand-name">3D Print Orders</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#/" data-route="/" class="nav-link">Замовлення</a></li>
+        <li><a href="#/new"   data-route="/new"   class="nav-link">+ Нове замовлення</a></li>
+        <li><a href="#/stock" data-route="/stock" class="nav-link">Склад розхідників</a></li>
+      </ul>
+    </nav>
+    <main id="view" class="main-content"></main>
+  </div>
+  <div id="toast-container"></div>
+  <script src="app.js"></script>
+</body>
+</html>
